@@ -1,12 +1,10 @@
 proxies:
-- name: 🇺🇸 24@exclavevpn
-  obfs: salamander
-  obfs-password: re61ep4ancwplwh8
-  password: 57beeeb0-03fc-4fc9-94da-7604488a7134
-  port: 40055
-  server: 154.40.49.216
+- name: US-@VPNine1
+  password: bwh-hy2-9f4a7c2e8b1d6053
+  port: 443
+  server: 176.122.147.114
   skip-cert-verify: true
-  sni: psstatic.cdn.bcebos.com
+  sni: mingabc.duckdns.org
   tls: false
   type: hysteria2
 - client-fingerprint: chrome
