@@ -1,4 +1,12 @@
 proxies:
+- name: '  = @xx'
+  password: 2vwMMy8t5Sjl5lfK9dNF1OrU9d0K25V2RNWLbTKwJ6o
+  port: 443
+  server: pixelcast.wwwinternetvideo.click
+  skip-cert-verify: true
+  sni: pixelcast.wwwinternetvideo.click
+  tls: false
+  type: hysteria2
 - name: DE_speednode_0003
   password: None
   port: 443
