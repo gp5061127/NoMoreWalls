@@ -1,10 +1,4 @@
 proxies:
-- name: 🇺🇸9@exclavevpn
-  password: 106a7dd1-8701-4016-82fb-eb75226390ff
-  port: 443
-  server: img.chesslore.wiki
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   name: 🇺🇸 美国1|@ripaojiedian
   network: ws
